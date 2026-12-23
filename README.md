@@ -29,13 +29,13 @@ The simulator models reactor kinetics, reactivity feedback, thermal-hydraulic be
 - `control_logic.py` - Reactor and plant control logic
 - `ui.py` - Tkinter user interface
 - `monitoring.py` - Readouts, alarms, and simulation update loop
+- `main.exe` - Run the simulation
 
 ## Running the Simulator
 
 Python 3 is required.
 
 ```bash
-python main.py
 ```
 
 
