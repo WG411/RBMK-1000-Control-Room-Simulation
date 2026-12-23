@@ -33,7 +33,6 @@ The simulator models reactor kinetics, reactivity feedback, thermal-hydraulic be
 
 ## Running the Simulator
 
-Python 3 is required.
 
 ```bash
 ```
